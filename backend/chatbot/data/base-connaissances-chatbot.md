@@ -70,7 +70,7 @@ Développeuse certifiée Simplon Sénégal (Développeur Web, Mobile et IA), ave
 Esprit entrepreneurial, vision produit, rigueur, adaptabilité, esprit d'équipe, persévérance. Taekwondo, lecture et écriture, veille technologique et IA.
 
 ## Compléments du site (générés depuis contenu.json)
-- Chiffres du site : 10 projets conçus et livrés.
+- Chiffres du site : 11 projets conçus et livrés.
 - Sen Suivi : devise « Un esprit sain pour une société saine » ; application : sen-suivi.vercel.app.
 - Liens des projets : Andë Sétal github.com/AndeSetale/Backend_AndeSetale ; YEES NAA CONNECT yeesnaa.com ; AfriStory shape-cyprus-02393842.figma.site ; Eco-Stock github.com/binetouguey3s/Eco-Stock ; Sunu Idées sunuideeopenrouter.vercel.app.
 - Méthode : Écouter → Concevoir → Construire → Livrer.

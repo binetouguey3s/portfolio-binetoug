@@ -48,13 +48,13 @@
   },
   "chiffres": [
     { "valeur": "Certifiée", "libelle": "Développeuse Web, Mobile & IA, Simplon Sénégal" },
-    { "valeur": "10", "libelle": "Projets conçus et livrés" },
+    { "valeur": "11", "libelle": "Projets conçus et livrés" },
     { "valeur": "1", "libelle": "Startup fondée : Sen Suivi la Solution" },
     { "valeur": "3", "libelle": "Langues : français, wolof, anglais" }
   ],
   "chiffresMobile": [
     { "valeur": "Certifiée", "libelle": "Web, Mobile & IA" },
-    { "valeur": "10", "libelle": "projets livrés" },
+    { "valeur": "11", "libelle": "projets livrés" },
     { "valeur": "1", "libelle": "startup fondée" }
   ],
   "apropos": {
