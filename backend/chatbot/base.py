@@ -92,7 +92,6 @@ def _complements(c: dict[str, Any], deja: str) -> list[str]:
     methode = c["methode"]
     # Les étapes seulement : leurs outils (UML, Figma, Docker…) sont déjà dans les compétences
     faits.append(f"Méthode : {' → '.join(e['titre'] for e in methode['etapes'])}.")
-    faits.append(f"Engagements : {' ; '.join(e['titre'] for e in methode['engagements'])}.")
 
 
     outils: list[str] = []

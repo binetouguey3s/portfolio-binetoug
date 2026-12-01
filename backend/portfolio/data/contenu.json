@@ -107,7 +107,8 @@
       { "num": "04", "nom": "Contrôle qualité par vision", "meta": "IA · Micro-service", "domaine": "VISION PAR ORDINATEUR", "description": "Micro-service de contrôle qualité automatisé sur images de produits, par vision par ordinateur.", "stack": ["FastAPI", "ResNet-50", "PyTorch"], "lien": { "label": "GitHub ↗", "url": "https://github.com/binetouguey3s/control-ComputerVision" } },
       { "num": "05", "nom": "JOJ Dakar 2026", "meta": "Designer UI/UX", "domaine": "UI/UX · ÉVÉNEMENT", "description": "Plateforme pour les spectateurs : 10 écrans utilisateur et 9 écrans d'administration, à partir d'un design system dédié.", "stack": ["Figma", "Design system"], "lien": { "label": "Voir la maquette ↗", "url": "" } },
       { "num": "06", "nom": "SenAgroLink", "meta": "Développement web · En ligne", "domaine": "AGRITECH · E-COMMERCE", "description": "Plateforme qui relie directement agriculteurs et consommateurs : boutiques en ligne, prix du marché, livraison et traçabilité des produits.", "stack": ["HTML", "CSS", "JavaScript", "PHP", "Python"], "lien": { "label": "Voir le site ↗", "url": "https://senagrolink.vercel.app/" } },
-      { "num": "07", "nom": "AfriStory", "meta": "UI/UX · Hackathon JOJ Dakar 2026", "domaine": "CULTURE · FINTECH", "description": "Réseau social culturel multilingue (wolof, diola, pulaar, sérère) où les créateurs sont rémunérés en FCFA via Orange Money.", "stack": ["Figma", "React Native", "Node.js", "Orange Money API"], "lien": { "label": "Voir le prototype ↗", "url": "https://shape-cyprus-02393842.figma.site/" } }
+      { "num": "07", "nom": "AfriStory", "meta": "UI/UX · Hackathon JOJ Dakar 2026", "domaine": "CULTURE · FINTECH", "description": "Réseau social culturel multilingue (wolof, diola, pulaar, sérère) où les créateurs sont rémunérés en FCFA via Orange Money.", "stack": ["Figma", "React Native", "Node.js", "Orange Money API"], "lien": { "label": "Voir le prototype ↗", "url": "https://shape-cyprus-02393842.figma.site/" } },
+      { "num": "08", "nom": "Dahira Cheikh Abdoulahi Seye", "meta": "Full-stack · En production", "domaine": "ASSOCIATION · PWA", "description": "PWA de l'association : médiathèque, cotisations, réservation de bus et carte de membre avec QR code, en 4 langues dont l'arabe.", "stack": ["React", "Django REST Framework", "PostgreSQL", "DeepL"], "lien": { "label": "Voir le site ↗", "url": "https://www.dahiracas.com/" } }
     ],
     "autresTitre": "AUTRES RÉALISATIONS",
     "autres": [
@@ -179,6 +180,7 @@
       { "id": "voir-vision", "label": "Voir le projet vision ↗", "cible": "projets.galerie[04].lien.url" },
       { "id": "voir-senagrolink", "label": "Voir SenAgroLink ↗", "cible": "projets.galerie[06].lien.url" },
       { "id": "voir-afristory", "label": "Voir AfriStory ↗", "cible": "projets.galerie[07].lien.url" },
+      { "id": "voir-dahira", "label": "Voir le site du Dahira ↗", "cible": "projets.galerie[08].lien.url" },
       { "id": "cv-general", "label": "Télécharger le CV Général", "cible": "identite.cv[0].fichier" },
       { "id": "cv-front", "label": "Télécharger le CV Front-End", "cible": "identite.cv[1].fichier" },
       { "id": "cv-back", "label": "Télécharger le CV Back-End", "cible": "identite.cv[2].fichier" },

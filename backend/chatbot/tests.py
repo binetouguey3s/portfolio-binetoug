@@ -191,6 +191,9 @@ class ActionsTests(SimpleTestCase):
         self.assertEqual(choisir_actions("donne-moi le cv back"), ["cv-back"])
         self.assertEqual(choisir_actions("donne le lien du cv"), ["cv-general"])
 
+    def test_question_sur_le_dahira_propose_son_site(self):
+        self.assertEqual(choisir_actions("Parle-moi de l'application du Dahira"), ["voir-dahira"])
+
     def test_regles_n_utilisent_que_des_identifiants_de_contenu_json(self):
         self.assertTrue({ident for ident, _ in REGLES} <= identifiants_autorises())
 

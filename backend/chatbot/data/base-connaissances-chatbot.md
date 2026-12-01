@@ -20,7 +20,7 @@
 - Langues : français (courant), wolof (langue maternelle), anglais (intermédiaire, B1).
 
 ## Profil
-Développeuse certifiée Simplon Sénégal (Développeur Web, Mobile et IA), avec une double compétence en développement logiciel et en gestion de projet technique. Elle maîtrise le cycle complet d'une application web et mobile : maquette Figma, front-end, back-end, intégration de l'IA, déploiement en production. Formation scientifique (mathématiques, physique, informatique) et en informatique industrielle et réseaux.
+Développeuse certifiée Simplon Sénégal (Développeur Web, Mobile et IA), avec une double compétence en développement logiciel et en gestion de projet technique. Elle maîtrise le cycle complet d'une application web et mobile : maquette Figma, front-end, back-end, intégration de l'IA, déploiement en production.
 
 ## Compétences
 - Back-end : Python, Django 5 (MVT, ORM, vues basées sur des classes, signaux, administration), Django REST Framework, FastAPI, Node.js ; conception d'API REST sécurisées et documentées (Swagger), authentification (JWT), architecture en micro-services.
@@ -56,6 +56,7 @@ Développeuse certifiée Simplon Sénégal (Développeur Web, Mobile et IA), ave
 - JOJ Dakar 2026 — Designer UI/UX : 10 écrans utilisateur et 9 écrans d'administration sur Figma.
 - SenAgroLink — Plateforme reliant agriculteurs et consommateurs (boutiques, prix du marché, livraison, traçabilité). Site : senagrolink.vercel.app
 - AfriStory — UI/UX, hackathon JOJ Dakar 2026 : réseau social culturel multilingue où les créateurs sont rémunérés en FCFA via Orange Money.
+- Dahira Cheikh Abdoulahi Seye — Full-stack. PWA d'association (React, DRF, PostgreSQL) : médiathèque, cotisations, réservation de bus, carte de membre à QR code ; 4 langues dont l'arabe (DeepL). En ligne : www.dahiracas.com
 
 ## Formation et certifications
 - Certification professionnelle Développeur Web, Mobile et IA (DWWM + IA) — Simplon Sénégal / African Tech Bridge, Dakar, 2026.
@@ -73,4 +74,3 @@ Esprit entrepreneurial, vision produit, rigueur, adaptabilité, esprit d'équipe
 - Sen Suivi : devise « Un esprit sain pour une société saine » ; application : sen-suivi.vercel.app.
 - Liens des projets : Andë Sétal github.com/AndeSetale/Backend_AndeSetale ; YEES NAA CONNECT yeesnaa.com ; AfriStory shape-cyprus-02393842.figma.site ; Eco-Stock github.com/binetouguey3s/Eco-Stock ; Sunu Idées sunuideeopenrouter.vercel.app.
 - Méthode : Écouter → Concevoir → Construire → Livrer.
-- Engagements : Un code lisible et documenté ; Des interfaces pour tout le monde ; Des solutions ancrées ici ; Une IA utile et encadrée.

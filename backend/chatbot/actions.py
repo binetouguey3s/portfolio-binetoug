@@ -24,6 +24,7 @@ REGLES: list[tuple[str, list[str]]] = [
     ("voir-vision", ["vision", "resnet", "resnet-50", "controle qualite", "pytorch", "computer vision"]),
     ("voir-senagrolink", ["senagrolink", "agriculteur", "agriculteurs"]),
     ("voir-afristory", ["afristory", "orange money", "hackathon"]),
+    ("voir-dahira", ["dahira", "dahiracas", "cheikh abdoulahi", "association", "carte de membre", "deepl"]),
     (
         "cv-back",
         ["back-end", "backend", "back end", "back", "django", "drf", "fastapi", "api", "apis", "python",
